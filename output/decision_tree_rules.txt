@@ -1,0 +1,21 @@
+CREDIT SCORING RULES (White Box Model)
+======================================
+|--- checking_status <= 1.50
+|   |--- duration <= 11.50
+|   |   |--- property_magnitude <= 2.50
+|   |   |   |--- class: good
+|   |   |--- property_magnitude >  2.50
+|   |   |   |--- class: good
+|   |--- duration >  11.50
+|   |   |--- duration <= 31.50
+|   |   |   |--- class: good
+|   |   |--- duration >  31.50
+|   |   |   |--- class: bad
+|--- checking_status >  1.50
+|   |--- purpose <= 7.50
+|   |   |--- credit_amount <= 4158.00
+|   |   |   |--- class: good
+|   |   |--- credit_amount >  4158.00
+|   |   |   |--- class: good
+|   |--- purpose >  7.50
+|   |   |--- class: good
